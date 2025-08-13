@@ -34,14 +34,20 @@
 
 ### 四、主要文件说明
 
-- `通信录管理软件.cpp`：主程序入口，负责用户交互和主流程控制
-- `Addressbook.h/cpp`：通信录类及其实现，封装联系人管理的主要功能
-- `Person.h`：联系人基类，定义通用属性
-- `Family.h/cpp`、`Friend.h/cpp`、`Colleague.h/cpp`、`Schoolmate.h/cpp`：各分组类及其实现，继承自Person
+项目采用分文件夹管理源码：
+
+- `src/` 目录：存放所有源文件（.cpp）
+  - `src/通信录管理软件.cpp`：主程序入口，负责用户交互和主流程控制
+  - `src/Addressbook.cpp`：通信录类主要功能实现
+  - `src/Colleague.cpp`、`src/Family.cpp`、`src/Friend.cpp`、`src/Schoolmate.cpp`：各分组类实现
+
+- `include/` 目录：存放所有头文件（.h）
+  - `include/Addressbook.h`：通信录类声明
+  - `include/Person.h`：联系人基类声明，定义通用属性
+  - `include/Colleague.h`、`include/Family.h`、`include/Friend.h`、`include/Schoolmate.h`：各分组类声明，继承自Person
 
 ### 五、运行说明
 
 1. 使用C++编译器（如Visual Studio）编译项目
 2. 运行生成的可执行文件，根据菜单提示进行操作
 3. 数据文件自动生成和读取，无需手动维护
-
